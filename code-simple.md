@@ -3,7 +3,7 @@ Dim TOKN = Await ImageshackSDK.Get_Token.GET_AuthToken(T_Username.Text, T_Passwo
 ```
 ```vb.net
     Dim Proxies As New ImageshackSDK.ProxyConfig With {.SetProxi = False, .ProxiIP = "103.105.48.16", .ProxiPort = "80"}
-    Dim cLNT As ImageshackSDK.IClient = New ImageshackSDK.HClient("41e1437dd5e492bdd2b419260163ea7c", Proxies)
+    Dim cLNT As ImageshackSDK.IClient = New ImageshackSDK.HClient("xxxxxxxdd2b419260163ea7c", Proxies)
 ```
 ```vb.net
         If T_TOKN.Text Is String.Empty Then MsgBox("get token first.", MsgBoxStyle.Exclamation, "no token!!") : Return
